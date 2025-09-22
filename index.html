@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PilotSuite – Application de gestion d’entreprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="./logo.png" alt="Logo PilotSuite">
+      <h1>PilotSuite</h1>
+    </div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#features">Fonctionnalités</a>
+      <a href="#pricing">Tarifs</a>
+      <a href="#cibles">Cibles</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+   <!-- ACCUEIL -->
+  <section id="accueil" class="hero">
+    <h2>Bienvenue sur <span>PilotSuite</span></h2>
+    <p>La solution tout-en-un pour la gestion comptable, de caisse et de facturation de votre entreprise.</p>
+    <a href="#contact" class="cta">Essayez gratuitement</a>
+  </section>
+  <section id="dashboard">
+  <div class="dashboard-container">
+    <h2>Aperçu du tableau de bord</h2>
+    <p>
+      Voici un aperçu clair et simple de l'interface PilotSuite. Vous pouvez suivre vos revenus, dépenses, transactions et gérer toutes les opérations comptables depuis un seul endroit.
+    </p>
+    <img src="./appercu.png" alt="Tableau de bord PilotSuite">
+  </div>
+</section>
+
+<section id="pricing">
+  <h3>Comment fonctionne CashPilot ?</h3>
+  <p>
+    CashPilot est une solution de gestion financière conçue pour simplifier le suivi des caisses, des dépenses et des ventes au sein des entreprises, organisations ou commerces.
+  </p>
+
+  <div class="pricing-details">
+    <ul>
+      <li>
+        <strong>Gestion de caisses en temps réel :</strong> Créez et suivez plusieurs caisses (principale, petite caisse, etc.) et surveillez leur solde automatiquement après chaque transaction.
+      </li>
+      <li>
+        <strong>Suivi des dépenses et recettes :</strong> Enregistrez toutes vos dépenses (achats, frais) et recettes (ventes, entrées d'argent) pour garder une trace claire et précise.
+      </li>
+      <li>
+        <strong>Gestion de la petite caisse :</strong> Permettez à vos collaborateurs de faire des demandes de décaissement, à valider ou rejeter selon les règles définies.
+      </li>
+      <li>
+        <strong>Facturation simple :</strong> Créez et envoyez des factures professionnelles à vos clients avec logo, détails, et génération automatique en PDF.
+      </li>
+      <li>
+        <strong>Suivi des stocks :</strong> Ajoutez vos produits, gérez les niveaux de stock, et recevez des alertes en cas de stock faible.
+      </li>
+      <li>
+        <strong>Rapports financiers :</strong> Générez des rapports détaillés (PDF/Excel) sur vos activités : dépenses, ventes, soldes, etc.
+      </li>
+      <li>
+        <strong>Multi-utilisateurs & sécurité :</strong> Ajoutez des membres de votre équipe avec des rôles spécifiques (Admin, utilisateur) pour collaborer en toute sécurité.
+      </li>
+    </ul>
+  </div>
+
+  <p class="cta-text">
+    Avec CashPilot, vous gagnez du temps, réduisez les erreurs et pilotez votre activité avec plus de clarté.
+  </p>
+</section>
+
+ 
+<script>
+  function updateCashBalance() {
+    // Simuler un solde mis à jour dynamiquement
+    const newBalance = Math.floor(Math.random() * 100000) + 10000;
+    document.getElementById('cashBalance').innerText = newBalance.toLocaleString() + " FCFA";
+  }
+
+  // Initialiser automatiquement à l'ouverture de la page
+  document.addEventListener("DOMContentLoaded", updateCashBalance);
+</script>
+
+  <script>
+  function updateCashBalance() {
+    // Simuler un solde mis à jour dynamiquement
+    const newBalance = Math.floor(Math.random() * 100000) + 10000;
+    document.getElementById('cashBalance').innerText = newBalance.toLocaleString() + " FCFA";
+  }
+
+  // Initialiser automatiquement à l'ouverture de la page
+  document.addEventListener("DOMContentLoaded", updateCashBalance);
+</script>
+
+
+  <!-- TARIFS -->
+<section id="pricing" class="pricing">
+  <h3>Modèle économique</h3>
+  <ul>
+    <li>✅ Aucun abonnement mensuel obligatoire</li>
+    <li>✅ Facturation à l’utilisation</li>
+    <li>✅ Rapports personnalisés</li>
+    <li>✅ Ajout possible de plusieurs utilisateurs</li>
+    <li>✅ Modèle flexible adapté aux PME</li>
+  </ul>
+</section>
+
+
+  <!-- CIBLES -->
+  <section id="cibles">
+  <h3>À qui s'adresse CashPilot ?</h3>
+  <p class="intro">CashPilot est conçu pour accompagner tous ceux qui gèrent une activité avec des flux financiers à suivre au quotidien.</p>
+
+  <div class="cible-cards">
+    <div class="cible-card">
+      <h4>Commerçants</h4>
+      <p>Suivi simple des ventes, des dépenses et du stock en temps réel.</p>
+    </div>
+    <div class="cible-card">
+      <h4>Petites entreprises</h4>
+      <p>Gestion complète de la caisse, facturation, rapport d'activité et multi-utilisateurs.</p>
+    </div>
+    <div class="cible-card">
+      <h4>Indépendants & Freelancers</h4>
+      <p>Facturation rapide, suivi des recettes, et analyse de la rentabilité.</p>
+    </div>
+    <div class="cible-card">
+      <h4>ONG & Projets communautaires</h4>
+      <p>Suivi des décaissements, traçabilité des dépenses, et rapports pour bailleurs.</p>
+    </div>
+  </div>
+</section>
+<section id="fondateur">
+  <div class="fondateur-container">
+    <img src="./boubacar-ba.jpg" alt="Boubacar Ba - Fondateur de PilotSuite" class="photo-fondateur">
+    <div class="fondateur-texte">
+      <h3>Boubacar Ba</h3>
+      <h4>Fondateur de PilotSuite</h4>
+      <p>
+        Entrepreneur passionné par la digitalisation des PME africaines, Boubacar Ba a créé <strong>PilotSuite</strong> pour offrir aux petites structures une solution simple, accessible et efficace pour gérer leur trésorerie et leur facturation, sans compétences comptables.
+      </p>
+      <p>
+        Avec une vision claire : rendre la gestion d'entreprise fluide, mobile et sécurisée pour tous.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h3>Contactez-nous</h3>
+    <form>
+      <input type="text" placeholder="Votre nom" required>
+      <input type="email" placeholder="Votre email" required>
+      <textarea placeholder="Votre message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 PilotSuite – Propulsé par Beuzeuh Solutions
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
